@@ -1,87 +1,62 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3a1c71,50:663399,100:8a2be2&height=180&section=header&text=Emer&fontSize=48&fontColor=ffffff" width="100%"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:3a1c71,50:663399,100:8a2be2&amp;height=180&amp;section=header&amp;text=Open Data&amp;fontSize=48&amp;fontColor=ffffff" width="100%"/>
+
+</p>
+
+
+<h3 align="center">Student & Researcher · Applied Macroeconometrics · Nicaragua</h3>
+
+
+<p align="center">
+  <img src="avatar/bonita.png" alt="Avatar" width="140"/>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="avatar/icon_kuin_frog-circle.png" alt="Kuin" width="80"/>
 </p>
 
 <p align="center">
-  <img src="avatar/bonita.png" width="140" alt="Banita" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="avatar/icon_kuin_frog-circle.png" width="80" alt="Kuin" />
+  Building reproducible quantitative models to study Nicaragua's economy, infrastructure and public health.
 </p>
+
+<p align="center">
+  <strong>English</strong> | <a href="README_ES.md">Español</a>
+</p>
+
+
+## About me
+
+Economics student and researcher based in Nicaragua. I develop applied models in R and Python, with a focus on macroeconomic analysis in a context where traditional banking data is limited, so I rely on alternative sources such as satellite imagery and open data.
+ 
+**Interests:** Bayesian econometrics · time series · volatility · predictive modeling · causality · machine learning · spatial and satellite data · open data / open code
 
 
 ---
 
 ### Featured Research
 
-* [**Remittances, Real Exchange Rate and Dutch Disease**](https://github.com/Emerson-nic/Bvar-Bvecm-Enfermedad_holandesa)  
-  Applied BVECM/BVAR framework | Published / In Press in *Nexo Revista Científica*.
+- [**Remittances, Real Exchange Rate and Dutch Disease**](https://github.com/Emerson-nic/Bvar-Bvecm-Enfermedad_holandesa)<br/>
+  Applied BVECM/BVAR framework | Published in *Nexo Revista Científica*.
 
-* [**Road Infrastructure and VIIRS Satellite Data**](https://github.com/Emerson-nic/road-infrastructure-nicaragua-viirs)  
-  Preprint available on Zenodo.
+- [**Road Infrastructure and VIIRS Satellite Data**](https://github.com/Emerson-nic/road-infrastructure-nicaragua-viirs)<br/>
+  Nighttime lights as a proxy for road density | Preprint available on Zenodo.
 
-* [**Effect of climate on dengue in Nicaragua**](https://github.com/Emerson-nic/Dengue-Nicaragua-Model)  
-  Impact of climatic variables on dengue (in active development).
+- [**Effect of Climate on Dengue in Nicaragua**](https://github.com/Emerson-nic/Dengue-Nicaragua-Model)<br/>
+  Impact of climatic variables on dengue | In active development.
 
----
 
-<details>
-  <summary><strong>Versión en Español (Clic para desplegar / ocultar)</strong></summary>
-  
-  <h4>Investigaciones Destacadas</h4>
-  <ul>
-    <li>
-      <a href="https://github.com/Emerson-nic/Bvar-Bvecm-Enfermedad_holandesa"><strong>Remesas, Tipo de Cambio Real y Enfermedad Holandesa</strong></a><br/>
-      Enfoque aplicado BVECM/BVAR | Publicado / En prensa en <em>Nexo Revista Científica</em>.
-    </li>
-    <li>
-      <a href="https://github.com/Emerson-nic/road-infrastructure-nicaragua-viirs"><strong>Infraestructura Vial y Datos Satelitales VIIRS</strong></a><br/>
-      Preprint disponible en Zenodo (en revisión).
-    </li>
-    <li>
-      <a href="https://github.com/Emerson-nic/Dengue-Nicaragua-Model"><strong>Efecto del clima en el dengue en Nicaragua</strong></a><br/>
-      Impacto de las variables climáticas en el dengue (en desarrollo activo).
-    </li>
-  </ul>
-</details>
+## Tools
+ 
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+ 
 
----
-
-### Interactive Dashboard
-
-<p align="left">
-  <a href="https://resiliencia-vial-nicaragua.streamlit.app/">
-    <img src="https://img.shields.io/badge/Streamlit-Resiliencia%20Vial%20Nicaragua-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit App" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://resiliencia-vial-nicaragua.streamlit.app/">
-    <img src="dashboard/dashboard_map_viirs.png" width="100%" alt="Dashboard Preview - Resiliencia Vial Nicaragua" />
-  </a>
-</p>
-
----
 
 ### Academic & Profiles
 
 <p align="center">
-  <a href="https://zenodo.org/records/21660851">
-    <img src="https://img.shields.io/badge/Zenodo-Preprint-02428A?style=for-the-badge&logo=zenodo&logoColor=white" alt="Zenodo" />
-  </a>
-  &nbsp;
-  <a href="https://orcid.org/0009-0009-6423-2883">
-    <img src="https://img.shields.io/badge/ORCID-Profile-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" />
-  </a>
-  &nbsp;
-  <a href="https://www.camjol.info/index.php/NEXO/article/view/23169">
-    <img src="https://img.shields.io/badge/Nexo-Paper-1B4D3E?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Nexo Journal" />
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/emer-nic">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="mailto:emerson.zeledon.ni@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+
+<a href="https://zenodo.org/records/21660851"> <img src="https://img.shields.io/badge/Zenodo-Preprint-02428A?style=for-the-badge&amp;logo=zenodo&amp;logoColor=white" alt="Zenodo"/> </a>   <a href="https://orcid.org/0009-0009-6423-2883"> <img src="https://img.shields.io/badge/ORCID-Profile-A6CE39?style=for-the-badge&amp;logo=orcid&amp;logoColor=white" alt="ORCID"/> </a>   <a href="https://www.camjol.info/index.php/NEXO/article/view/23169"> <img src="https://img.shields.io/badge/Nexo-Paper-1B4D3E?style=for-the-badge&amp;logo=googlescholar&amp;logoColor=white" alt="Nexo Journal"/> </a>   <a href="https://www.linkedin.com/in/emer-nic"> <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"/> </a>   <a href="mailto:emerson.zeledon.ni@gmail.com"> <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"/> </a>
+
 </p>
