@@ -1,6 +1,6 @@
 <p align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:3a1c71,50:663399,100:8a2be2&amp;height=180&amp;section=header&amp;text=Open Data&amp;fontSize=48&amp;fontColor=ffffff" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:3a1c71,50:663399,100:8a2be2&amp;height=180&amp;section=header&amp;text=Open%20Data&amp;fontSize=48&amp;fontColor=ffffff" width="100%"/>
 
 </p>
 
@@ -12,7 +12,7 @@
   <img src="avatar/bonita.png" alt="Avatar" width="140"/>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="avatar/icon_kuin_frog-circle.png" alt="Kuin" width="80"/>
-</p>
+</p> 
 
 <p align="center">
   Building reproducible quantitative models to study Nicaragua's economy, infrastructure and public health.
